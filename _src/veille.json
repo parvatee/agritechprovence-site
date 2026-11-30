@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-11-24",
+    "semaine": "2026-11-30",
+    "categorie": "Réglementaire",
+    "titre": "Omnibus pesticides : le vote du Parlement européen repoussé à 2027",
+    "source": "L'Info Durable (AFP)",
+    "url": "https://www.linfodurable.fr/politique/pesticides-illimites-vote-repousse-2027-au-parlement-europeen-59837",
+    "pays": "Union européenne",
+    "mots_cles": [
+      "réglementation",
+      "pesticides",
+      "Parlement européen"
+    ],
+    "resume": "Selon des sources parlementaires, le Parlement européen ne votera pas avant janvier ou février sur l'Omnibus X, qui simplifie les règles sur les pesticides ; le vote était attendu en décembre. La Commission veut des autorisations plus longues, voire illimitées pour certaines substances ; les États membres réservent l'autorisation illimitée aux substances à faible risque. 52 organisations scientifiques et médicales de 16 pays demandent une suspension en attendant une évaluation indépendante.",
+    "lecture": "Le calendrier européen glisse encore. Notre demande d'expérimentation 2027 dans le Luberon se prépare donc dans le cadre français actuel, sans attendre Bruxelles. Nous suivons le texte jusqu'au vote."
+  },
+  {
+    "date": "2026-11-30",
+    "semaine": "2026-11-30",
+    "categorie": "Réglementaire",
+    "titre": "Nouvelle-Zélande : la filière drone s'oppose à la dérégulation des drones agricoles",
+    "source": "sUAS News",
+    "url": "https://suasnews.com/2026/11/uavnz-calls-for-evidence-based-regulation-not-politically-driven-deregulation",
+    "pays": "Nouvelle-Zélande",
+    "mots_cles": [
+      "épandage par drone",
+      "réglementation",
+      "Nouvelle-Zélande"
+    ],
+    "resume": "L'association professionnelle UAVNZ demande au gouvernement d'expliquer son choix. Le ministère des Transports recommandait une certification simplifiée avec formation obligatoire, appareils approuvés et contrôle ; le gouvernement a retenu une simple déclaration, sans certificat d'opérateur ni licence de pilote. L'association des aviateurs agricoles AIANZ partage ces inquiétudes et UAVNZ soutient une pétition parlementaire.",
+    "lecture": "Ce sont les professionnels du drone eux-mêmes qui refusent la facilité. Formation, matériel approuvé et contrôle sont ce qui rendra le traitement par drone acceptable pour les riverains comme pour les vignerons. Notre projet 2027 sera une expérimentation encadrée, pas un raccourci."
+  },
+  {
+    "date": "2026-11-23",
+    "semaine": "2026-11-30",
+    "categorie": "Agricole",
+    "titre": "Champagne : cépages résistants, sélection massale et conservatoires face au climat",
+    "source": "Vinetur, d'après Decanter",
+    "url": "https://www.vinetur.com/fr/20261123111707/champagne-producers-rework-vineyards-to-protect-the-regions-signature-style.html",
+    "pays": "France",
+    "mots_cles": [
+      "cépages résistants",
+      "climat",
+      "Champagne"
+    ],
+    "resume": "L'INAO autorise depuis 2022, à titre expérimental, le cépage résistant Voltis dans la limite de 5 % de la surface d'une exploitation et de 10 % d'un assemblage, avec un bilan prévu en 2032. Le CIVC porte avec la Bourgogne, le Beaujolais et le Jura le projet Qanopée (10 millions d'euros) pour sécuriser plus de 20 cépages. Les couverts végétaux peuvent abaisser le degré sur certaines parcelles, mais concurrencent la vigne pour l'eau en année sèche.",
+    "lecture": "Changer de matériel végétal prend des décennies ; d'ici là, ce sont les parcelles d'aujourd'hui qu'il faut protéger. Un cépage résistant au mildiou et à l'oïdium ne l'est pas à la flavescence dorée : la prospection reste indispensable, même dans un vignoble renouvelé."
+  },
+  {
+    "date": "2026-11-26",
+    "semaine": "2026-11-30",
+    "categorie": "Technique",
+    "titre": "Italie : 27 millions d'euros pour une vigne connectée, du capteur au marché",
+    "source": "WineNews",
+    "url": "https://winenews.it/en/from-vineyard-to-market-among-technology-and-ai-wine-research-team-invests-27-million-euros_608898",
+    "pays": "Italie",
+    "mots_cles": [
+      "IA",
+      "télédétection",
+      "Italie"
+    ],
+    "resume": "Le réseau Wine Research Team, fondé en 2014 autour de l'œnologue Riccardo Cotarella, lance un programme de 27 millions d'euros, dont 17 millions de fonds publics du plan de relance italien gérés par Ismea. Le volet « Smart Vineyard » associe capteurs connectés, stations météo, sondes de sol, télédétection par satellite et drone, et modèles de risque botrytis. Les gains annoncés, dont 20 à 30 % de produits phytosanitaires en moins, sont des objectifs, pas des mesures.",
+    "lecture": "Un objectif chiffré n'est pas un résultat. Ce qui convaincra les vignerons, ce sont des données mesurées parcelle par parcelle et confrontées au sol. C'est pour cela que nous publions nos résultats 2026 par cépage, zone par zone, avec ce que la visite au rang a confirmé."
+  },
+  {
+    "date": "2026-11-24",
+    "semaine": "2026-11-30",
+    "categorie": "Technique",
+    "titre": "Piémont : drones et IA dans les vignes, « l'image ne remplace pas l'inspection »",
+    "source": "Targatocn",
+    "url": "https://www.targatocn.it/2026/11/24/leggi-notizia/argomenti/agricoltura-10/articolo/innovazione-e-viticoltura-cia-cuneo-ecco-come-droni-robotica-e-ia-possono-diventare-uno-strument.html",
+    "pays": "Italie",
+    "mots_cles": [
+      "drone",
+      "IA",
+      "prospection",
+      "Popillia japonica"
+    ],
+    "resume": "Le 23 novembre à Monforte d'Alba, la Cia Cuneo réunissait chercheurs et entreprises dans le cadre du projet de filière Grape.S, financé par le plan de relance. Viso Drones a montré que l'image drone distingue chaque couvert, révèle les écarts de vigueur et signale les anomalies pour bâtir des cartes d'intervention, sans remplacer la visite sur place. Pàlada a présenté un protocole de repérage et de comptage du scarabée japonais (Popillia japonica) dans les vignes par images multispectrales et IA, encore au stade de la recherche.",
+    "lecture": "C'est notre méthode, dite par d'autres : le drone désigne, le vigneron constate. Sur une Marsanne en 2026, les 2 zones désignées par le drone contenaient les 2 foyers de mildiou trouvés au sol. Le repérage d'insectes ravageurs par l'image est une piste à suivre pour la prospection."
+  },
+  {
+    "date": "2026-11-28",
+    "semaine": "2026-11-30",
+    "categorie": "Agronomique",
+    "titre": "Catalogne : l'IRTA lance des essais pour prévoir la récolte avec drones, capteurs et IA",
+    "source": "Vinetur",
+    "url": "https://www.vinetur.com/en/20261128112123/irta-begins-vineyard-trials-in-raimat-to-forecast-grape-harvests-with-artificial-intelligence.html",
+    "pays": "Espagne",
+    "mots_cles": [
+      "stress hydrique",
+      "rendement",
+      "IA",
+      "Espagne"
+    ],
+    "resume": "Le projet YIELD4CAST a démarré sur un domaine de Raimat : réseau de capteurs de sol et de vigne, vols de drones à caméras thermique et multispectrale, véhicules instrumentés au sol. Ces données nourriront des modèles agronomiques qui doivent prévoir la récolte plus tôt et mesurer l'effet du manque d'eau et des canicules sur l'état hydrique, la croissance et la charge. Aucun calendrier ni résultat de précision n'est encore donné ; les données seront partagées en science ouverte.",
+    "lecture": "Le stress hydrique est la grande question agronomique du Luberon. La caméra thermique, que notre Mavic 3M n'embarque pas, reste l'outil de référence pour l'état hydrique ; nos indices multispectraux mesurent une vigueur, pas un besoin en eau. Les résultats ouverts de l'IRTA seront à suivre de près."
+  },
+  {
     "date": "2026-11-20",
     "semaine": "2026-11-23",
     "categorie": "Technique",
