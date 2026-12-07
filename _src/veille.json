@@ -1,5 +1,102 @@
 [
   {
+    "date": "2026-12-03",
+    "semaine": "2026-12-07",
+    "categorie": "Réglementaire",
+    "titre": "Flavescence dorée : la campagne 2026 se clôt en PACA sur 328 parcelles contaminées",
+    "source": "DRAAF PACA, communiqué du SRAL du 3 décembre 2026",
+    "url": "https://sannes.fr/wp-content/uploads/sites/392/2026/06/FD-Communique_SRAL_3-decembre-2026.pdf",
+    "pays": "France",
+    "mots_cles": [
+      "flavescence dorée",
+      "prospection",
+      "PACA",
+      "Vaucluse"
+    ],
+    "resume": "Prospections et analyses terminées : 328 parcelles contaminées sur 62 communes de la région, pour 1 736 résultats transmis par les laboratoires, dont 19 % positifs. Le Vaucluse compte 201 parcelles, les Bouches-du-Rhône 98 et le Var 28 ; une parcelle est confirmée dans les Alpes-de-Haute-Provence et aucune analyse n'est positive dans les Hautes-Alpes. Le communiqué signale de nouvelles communes atteintes et des parcelles où les ceps malades se comptent par centaines.",
+    "lecture": "Six parcelles contaminées sur dix en PACA sont en Vaucluse, c'est notre terrain direct. Ce bilan ne tombe qu'une fois toute la prospection à pied terminée, et c'est précisément là que le drone peut faire gagner du temps : dire quelles zones regarder d'abord. Sur un Marselan atteint suivi en 2026, 6 des 8 zones que nous avions désignées étaient plus denses en ceps malades que la moyenne de la parcelle."
+  },
+  {
+    "date": "2026-12-01",
+    "semaine": "2026-12-07",
+    "categorie": "Réglementaire",
+    "titre": "États-Unis : la règle sur les vols de drones hors vue attendue au 7 décembre",
+    "source": "DroneLife",
+    "url": "https://dronelife.com/2026/12/01/faa-bvlos-rule-december-7-deadline/",
+    "pays": "États-Unis",
+    "mots_cles": [
+      "réglementation",
+      "drone",
+      "BVLOS"
+    ],
+    "resume": "La règle finale Part 108, qui doit encadrer les vols de drones hors vue directe, était encore en revue réglementaire au 1er décembre. L'échéance fixée par le FAA Reauthorization Act de 2024 tombe le 7 décembre 2026, seize mois après la publication du projet au Federal Register. Le texte ouvrirait des opérations de routine hors vue, agriculture comprise, avec des appareils allant jusqu'à 1 320 livres selon la catégorie.",
+    "lecture": "Hors vue, un télépilote couvre plusieurs parcelles sans se déplacer entre chacune : c'est le premier levier de coût d'un service de détection, donc du prix à l'hectare pour le vigneron. En France nous volons en vue directe, et c'est notre cadre. La façon dont les États-Unis bornent le hors vue annonce le débat qui viendra en Europe."
+  },
+  {
+    "date": "2026-12-04",
+    "semaine": "2026-12-07",
+    "categorie": "Agricole",
+    "titre": "Espagne : la surface de vigne bio recule de 4,1 %, deuxième année de baisse",
+    "source": "Vinetur",
+    "url": "https://www.vinetur.com/en/20261204112641/spains-organic-vineyard-area-shrinks-41-in-2025-its-second-straight-annual-decline.html",
+    "pays": "Espagne",
+    "mots_cles": [
+      "agriculture biologique",
+      "Espagne",
+      "économie"
+    ],
+    "resume": "L'Espagne comptait 158 123 hectares de vigne conduits en bio en 2025, soit 18 % de son vignoble et 6 738 hectares de moins qu'en 2024. Castilla-La Mancha, première région bio avec 62 185 hectares, perd 9,3 % et concentre 94,3 % de la perte nette nationale ; la Catalogne recule de 1,5 %. Le nombre d'opérateurs enregistrés atteint 1 488, avec 13 entrées nettes contre 56 un an plus tôt.",
+    "lecture": "Ce recul est espagnol, mais il rappelle une réalité du bio partout : plus de passages, plus de surveillance, donc plus de temps. C'est là que la technologie a un rôle utile, réduire le temps passé à chercher, pas remplacer le vigneron. Nous travaillons exclusivement en bio, et l'enjeu est de faire gagner des heures à ceux qui tiennent."
+  },
+  {
+    "date": "2026-12-04",
+    "semaine": "2026-12-07",
+    "categorie": "Agricole",
+    "titre": "Bordeaux : environ 24 000 hectares de vigne arrachés en trois ans",
+    "source": "Vinetur",
+    "url": "https://www.vinetur.com/en/20261204112593/bordeaux-growers-have-uprooted-about-24000-hectares-of-vines-in-three-years.html",
+    "pays": "France",
+    "mots_cles": [
+      "arrachage",
+      "économie",
+      "Bordeaux"
+    ],
+    "resume": "Selon le CIVB, environ 24 000 hectares ont été arrachés en trois ans dans le Bordelais. La surface passerait d'environ 86 000 hectares en 2025 à environ 80 000 hectares en 2026, pour une production préliminaire d'environ 3 millions d'hectolitres. La Chine représente environ 12 % du volume exporté par Bordeaux, et la valeur des expéditions vers la Chine continentale, supérieure à 300 millions d'euros en 2025, a reculé de 10 %.",
+    "lecture": "Un vignoble qui se réduit n'a pas moins besoin de précision, il en a davantage : les hectares qui restent sont ceux qui doivent payer les charges, et une récolte perdue ne se rattrape pas ailleurs. La question n'est plus de produire plus, elle est de ne plus perdre."
+  },
+  {
+    "date": "2026-12-01",
+    "semaine": "2026-12-07",
+    "categorie": "Technique",
+    "titre": "Transférer une IA viticole d'un vignoble à l'autre reste une question ouverte",
+    "source": "Information (MDPI)",
+    "url": "https://www.mdpi.com/2078-2489/17/12/1213",
+    "pays": "International",
+    "mots_cles": [
+      "IA",
+      "drone",
+      "télédétection"
+    ],
+    "resume": "Cette synthèse de la littérature examine la transférabilité des solutions de drone et d'intelligence artificielle en viticulture de précision : détection de maladies, comptage de grappes, pulvérisation, cartographie. Les auteurs notent que les systèmes publiés sont souvent conçus et validés pour un seul vignoble et que leur généralisation à d'autres reste une question ouverte. Ils proposent une démarche orientée déploiement : contexte, données disponibles, choix du capteur, plan de vol, faisabilité économique et validation locale.",
+    "lecture": "C'est la question que tout vigneron devrait poser à un prestataire, nous compris : validé où, sur quels cépages, à quelle altitude, et vérifié par qui au sol ? Nos 109 vols et 27 000 images de 2026 ne valent pas comme performance affichée, ils valent comme ancrage : ils viennent des parcelles du Luberon, et tous nos vols de flavescence dorée ont été vérifiés au sol."
+  },
+  {
+    "date": "2026-10-23",
+    "semaine": "2026-12-07",
+    "categorie": "Agronomique",
+    "titre": "Pulvérisation par drone : plus la végétation est dense, moins le bas du feuillage reçoit",
+    "source": "Bioengineer.org, d'après Sassu et al., Smart Agricultural Technology",
+    "url": "https://bioengineer.org/dense-vine-canopies-leave-lower-grapevine-layers-under-sprayed-drone-trial-finds/",
+    "pays": "Italie",
+    "mots_cles": [
+      "épandage par drone",
+      "drone",
+      "Italie"
+    ],
+    "resume": "En Sardaigne, sur une parcelle de Vermentino conduite en Guyot, les auteurs ont cartographié le volume de végétation par drone une semaine avant le traitement, puis mesuré les dépôts d'un drone de 25 kg sur des papiers hydrosensibles placés à 0,70 m et 1,60 m du sol. Selon la présentation de l'étude, plus le volume de canopée est élevé, moins la couverture et la densité de gouttes sont bonnes, et l'effet est le plus marqué en bas de feuillage, dans la zone de production. Un seul vol, un site, un cépage : les auteurs parlent d'associations statistiques, pas de causalité.",
+    "lecture": "Cette étude dit pourquoi détection et traitement vont ensemble. Traiter en plein par drone une végétation refermée, c'est accepter de mal traiter le bas du feuillage, là où sont les grappes. Traiter un foyer déjà repéré, tôt, quand le feuillage est encore ouvert, est une autre affaire : c'est ainsi qu'il faut lire notre demande d'autorisation expérimentale pour 2027."
+  },
+  {
     "date": "2026-11-24",
     "semaine": "2026-11-30",
     "categorie": "Réglementaire",
