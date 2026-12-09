@@ -16,6 +16,8 @@ PAGES = [
      "Agritech Provence survole les vignes bio de Provence avec un drone multispectral et une intelligence artificielle, et dit aux vignerons où aller voir.", "accueil"),
     ("solution.html", "Notre solution | Agritech Provence",
      "Mildiou, oïdium, flavescence dorée, manquants : notre méthode de détection par drone multispectral, de la carte au terrain.", "solution"),
+    ("ia.html", "Notre IA | Agritech Provence",
+     "Comment l'intelligence artificielle d'Agritech Provence apprend vol après vol, ce qu'elle fait, ce qu'elle ne fait pas, et à qui appartiennent les images.", "ia"),
     ("resultats.html", "Résultats 2026 | Agritech Provence",
      "Ce que le drone a vu dans les vignes : premiers résultats de la campagne 2026, présentés par cépage.", "resultats"),
     ("equipe.html", "À propos | Agritech Provence",
@@ -33,7 +35,7 @@ PAGES = [
     ("404.html", "Page introuvable | Agritech Provence", "Cette page n'existe pas.", None),
 ]
 
-MENU = [("solution", "solution.html", "Notre solution"), ("resultats", "resultats.html", "Résultats 2026"),
+MENU = [("solution", "solution.html", "Notre solution"), ("ia", "ia.html", "Notre IA"), ("resultats", "resultats.html", "Résultats 2026"),
         ("equipe", "equipe.html", "À propos"), ("prix", "prix.html", "Prix et soutiens"),
         ("actualites", "actualites.html", "Actualités"), ("presse", "presse.html", "Presse")]
 
@@ -44,6 +46,8 @@ EN_PAGES = [
      "Agritech Provence flies a multispectral drone over organic vineyards in Provence and uses artificial intelligence to tell winegrowers where to look.", "accueil"),
     ("solution.html", "Our solution | Agritech Provence",
      "Downy mildew, powdery mildew, flavescence dorée, missing vines: how we detect disease hotspots with a multispectral drone, from the map to the field.", "solution"),
+    ("ia.html", "Our AI | Agritech Provence",
+     "How Agritech Provence's artificial intelligence learns flight after flight, what it does, what it does not, and who owns the images.", "ia"),
     ("resultats.html", "2026 results | Agritech Provence",
      "What the drone saw in the vineyards: first results of the 2026 season, presented by grape variety.", "resultats"),
     ("equipe.html", "About | Agritech Provence",
@@ -56,7 +60,7 @@ EN_PAGES = [
      "Winegrower, journalist, institution or partner: let's talk about your vineyards.", "contact"),
 ]
 EN_FILES = {f for f, *_ in EN_PAGES}
-MENU_EN = [("solution", "solution.html", "Our solution"), ("resultats", "resultats.html", "2026 results"),
+MENU_EN = [("solution", "solution.html", "Our solution"), ("ia", "ia.html", "Our AI"), ("resultats", "resultats.html", "2026 results"),
            ("equipe", "equipe.html", "About"), ("prix", "prix.html", "Awards"),
            ("presse", "presse.html", "Press")]
 PRESS_LABELS_EN = {"Lire l'article": "Read (in French)", "Lire le post": "Read the post (in French)",

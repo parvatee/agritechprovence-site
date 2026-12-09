@@ -55,7 +55,7 @@ p{margin:0}
 .menu .btn{color:#EEF0E6;min-height:44px;padding:10px 20px;text-decoration:none}
 .menu .btn:hover,.menu .btn[aria-current="page"]{color:#fff;text-decoration:none}
 .menu-toggle{display:none;background:none;border:1px solid var(--bord);color:var(--encre);border-radius:8px;min-width:48px;min-height:44px;font:inherit;cursor:pointer}
-@media (max-width:1180px){
+@media (max-width:1260px){
   .menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 14px}
   .menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--creme);flex-direction:column;align-items:stretch;gap:0;padding:8px 16px 20px;border-bottom:1px solid var(--bord)}
   .menu.is-open{display:flex}
@@ -220,3 +220,4 @@ a[href^="mailto"]{overflow-wrap:anywhere}
 .veille-source a{color:var(--vert-texte);font-weight:600}
 [hidden]{display:none !important}
 #articles,#veille{scroll-margin-top:90px}
+.menu a{white-space:nowrap}
