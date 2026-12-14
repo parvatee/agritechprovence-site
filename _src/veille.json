@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-11",
+    "semaine": "2026-12-14",
+    "categorie": "Réglementaire",
+    "titre": "Cuivre : le Conseil d'État donne raison à l'Anses sur quatre fongicides cupriques en vigne",
+    "source": "Réussir Vigne",
+    "url": "https://www.reussir.fr/articles/cuivre-le-conseil-detat-donne-raison-lanses-sur-quatre-produits-cupriques-en-vigne",
+    "pays": "France",
+    "mots_cles": [
+      "réglementation",
+      "cuivre",
+      "mildiou",
+      "agriculture biologique",
+      "Anses"
+    ],
+    "resume": "Le 10 décembre, le Conseil d'État a annulé les suspensions obtenues en référé par le fabricant allemand Cosaco contre les décisions de l'Anses sur quatre produits cupriques en vigne : Funguran OH et Funguran OH 300 SC, retirés pour cet usage, Kocide Opti et Kocide 2000, restreints. L'Anses s'appuyait sur un risque pour les opérateurs, les données disponibles ne permettant pas de l'exclure aux conditions d'emploi revendiquées. Les organisations de la filière, dont France Vin Bio et la Fnab, demandent un délai de grâce de 18 mois.",
+    "lecture": "Le cuivre reste le premier rempart des vignerons bio contre le mildiou, et la gamme se resserre. Moins de produits, c'est moins de marge d'erreur sur le moment et l'endroit où l'on protège. Repérer plus vite les zones où les premiers foyers apparaissent aide à penser la protection parcelle par parcelle."
+  },
+  {
+    "date": "2026-12-10",
+    "semaine": "2026-12-14",
+    "categorie": "Agricole",
+    "titre": "Arrachage aidé : la fin des travaux repoussée au 31 mars 2027, 48 % des surfaces déclarées",
+    "source": "Vinabox",
+    "url": "https://www.vinabox.fr/actu/filiere-business/arrachage-vignes-48-pourcent-report-31-mars-2027/",
+    "pays": "France",
+    "mots_cles": [
+      "arrachage",
+      "économie",
+      "FranceAgriMer"
+    ],
+    "resume": "Le conseil spécialisé vin de FranceAgriMer a validé le 9 décembre le report au 31 mars 2027 de la date limite des travaux d'arrachage aidé, jusque-là fixée au 31 décembre 2026. À cette date, 13 017 hectares sur les 27 072 engagés avaient été déclarés arrachés, soit 48 %. La déclaration des surfaces arrachées glisse au 30 avril 2027.",
+    "lecture": "Plus de 27 000 hectares engagés à l'arrachage : le vignoble français se resserre et chaque hectare restant doit rapporter davantage. Moins de surface ne veut pas dire moins de surveillance par personne, avec des équipes souvent réduites. Savoir où aller voir en priorité devient une question de rentabilité, pas seulement de technique."
+  },
+  {
+    "date": "2026-12-09",
+    "semaine": "2026-12-14",
+    "categorie": "Technique",
+    "titre": "Cornell ouvre un centre de robotique pour automatiser la prospection des maladies de la vigne",
+    "source": "Global Agriculture",
+    "url": "https://www.global-agriculture.com/ag-tech-research-news/cornell-opens-robotics-center-to-automate-vineyard-disease-scouting/",
+    "pays": "États-Unis",
+    "mots_cles": [
+      "robotique",
+      "IA",
+      "vision par ordinateur",
+      "mildiou",
+      "oïdium"
+    ],
+    "resume": "Cornell AgriTech a inauguré à Geneva, dans l'État de New York, un centre consacré à la robotique et à l'intelligence agricoles. Son robot terrestre PhytoPatholoBot photographie le feuillage de profil dans les rangs et sépare par vision par ordinateur les tissus sains des symptômes d'oïdium et de mildiou ; une étude publiée en 2025 juge ses estimations de sévérité comparables à celles de prospecteurs expérimentés. Un second système, HyperBird, travaille en laboratoire sur l'imagerie hyperspectrale.",
+    "lecture": "Robot au sol et drone ne se concurrencent pas : le drone survole la parcelle entière et désigne les zones à regarder, le robot ou le vigneron vérifie de près. La référence retenue par Cornell reste l'œil du prospecteur expérimenté, et c'est la bonne. Chez nous aussi, l'image propose et le terrain confirme."
+  },
+  {
+    "date": "2026-12-09",
+    "semaine": "2026-12-14",
+    "categorie": "Technique",
+    "titre": "Ligurie : le projet DROLig présente ses premiers essais de drone en vignes en terrasses",
+    "source": "Sanremonews",
+    "url": "https://www.sanremonews.it/2026/12/09/leggi-notizia/argomenti/eventi-1/articolo/imperia-droni-per-la-viticoltura-eroica-martedi-15-dicembre-incontro-pubblico-alla-sede-cia.html",
+    "pays": "Italie",
+    "mots_cles": [
+      "épandage par drone",
+      "Italie",
+      "forte pente"
+    ],
+    "resume": "Le 15 décembre à Imperia, le projet DROLig présente aux viticulteurs les premières données de ses essais de pulvérisation par drone sur des vignes en terrasses et en forte pente. Il est porté par le C.I.P.A.T. Imperia avec le réseau d'entreprises Terre del Moscatello et l'appui scientifique de l'Université de Turin, et financé par le programme de développement rural de Ligurie avec l'Union européenne.",
+    "lecture": "Les terrasses sont le terrain où le drone de traitement a le plus de sens : le tracteur n'y passe pas et le traitement à dos d'homme coûte cher. Ce sont aussi les situations que la loi française ouvre déjà au drone. Les données d'un essai mené sur un vrai relief diront plus que n'importe quelle brochure, nous les suivrons."
+  },
+  {
+    "date": "2026-12-08",
+    "semaine": "2026-12-14",
+    "categorie": "Réglementaire",
+    "titre": "États-Unis : l'échéance du 7 décembre passée, toujours pas de règle sur les vols hors vue",
+    "source": "DroneLife",
+    "url": "https://dronelife.com/2026/12/08/bvlos-rule-deadline-part-108-regulatory-review/",
+    "pays": "États-Unis",
+    "mots_cles": [
+      "réglementation",
+      "drone",
+      "BVLOS"
+    ],
+    "resume": "La règle finale Part 108, qui doit encadrer les vols de drones hors vue directe, n'a pas été publiée à l'échéance légale du 7 décembre 2026. Le texte est en revue à la Maison-Blanche depuis le 10 juillet et aucune nouvelle date n'était annoncée au 8 décembre. La loi ne prévoit pas de sanction en cas de retard, et les dérogations en cours restent valables.",
+    "lecture": "Nous avions signalé l'échéance la semaine dernière : elle est passée sans texte. Le point qui bloque, selon la presse spécialisée, est la priorité entre drones et aéronefs habités, une question sensible pour tous les appareils qui volent bas au-dessus des cultures. L'Europe regardera comment Washington la tranche avant d'ouvrir le même débat."
+  },
+  {
+    "date": "2026-03-19",
+    "semaine": "2026-12-14",
+    "categorie": "Agronomique",
+    "titre": "Flavescence dorée ou bois noir : l'imagerie hyperspectrale distingue les jaunisses sur feuille",
+    "source": "Frontiers in Plant Science",
+    "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1794713/pdf",
+    "pays": "Allemagne, Italie",
+    "mots_cles": [
+      "flavescence dorée",
+      "hyperspectral",
+      "télédétection"
+    ],
+    "resume": "Des chercheurs du Julius Kühn-Institut, du Fraunhofer IOSB et du centre de recherche de Laimburg ont analysé 4 500 images hyperspectrales de feuilles, sur 224 bandes entre 400 et 1 000 nm, pour distinguer la flavescence dorée, le bois noir, une troisième jaunisse et des stress aux symptômes voisins. Sur les cépages noirs, le modèle dépasse 95 % de score F1 pour toutes les classes ; sur les cépages blancs, ce score va de 54,2 % à 96,8 % selon les classes.",
+    "lecture": "Flavescence dorée et bois noir se ressemblent à l'œil, et seule l'analyse en laboratoire tranche. L'étude montre que la difficulté est plus grande sur les cépages blancs, où les symptômes sont moins marqués, et elle travaille sur feuille, pas depuis le ciel. Elle conforte notre position : l'image oriente la prospection, le diagnostic reste une analyse."
+  },
+  {
     "date": "2026-12-03",
     "semaine": "2026-12-07",
     "categorie": "Réglementaire",
