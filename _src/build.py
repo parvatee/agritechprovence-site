@@ -161,6 +161,10 @@ def page(fname, title, desc, key, body, lang="fr"):
 # Revue de presse, du plus recent au plus ancien. url = None tant que le lien n'est pas connu.
 PRESS = [
     # (media, date, titre, url, libelle du lien, affiche en page d'accueil)
+    ("Made in Marseille", "18 déc. 2026", "Quatre start-ups régionales primées pour leurs innovations en intelligence artificielle",
+     "https://madeinmarseille.net/actualite/216791-intelligence-artificielle-start-ups-caap/", "Lire l'article", False),
+    ("Gomet'", "17 déc. 2026", "IA et territoire : le Crédit Agricole Alpes Provence prime quatre start-up",
+     "https://gomet.net/ia-et-territoire-le-credit-agricole-alpes-provence/", "Lire l'article", False),
     ("Bloom Agritech", "9 déc. 2026", "Comment mieux détecter les maladies de la vigne ? « En mutualisant les images recueillies par drone », répond Julie Demarigny",
      "https://www.bloom-agritech.com/fr/article/comment-mieux-detecter-les-maladies-de-la-vigne-en-mutualisant-les-images-recueillies-par-drone-repond-julie-demarigny-56830", "Lire l'article", False),
     ("Terre&amp;Toi média · YouTube", "14 nov. 2026", "Apt. Julie Demarigny : lauréate grâce à sa technique drone + IA, pour l'agriculture",
