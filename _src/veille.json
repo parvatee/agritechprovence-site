@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-19",
+    "semaine": "2026-12-21",
+    "categorie": "Réglementaire",
+    "titre": "Italie : la loi ColtivaItalia décale le départ de l'expérimentation de pulvérisation par drone",
+    "source": "Nos Alpes",
+    "url": "https://nosalpes.eu/2026/12/19/droni-vigneti-terrazzati-ceriana-liguria-alpi/",
+    "pays": "Italie",
+    "mots_cles": [
+      "réglementation",
+      "épandage par drone",
+      "Italie",
+      "forte pente"
+    ],
+    "resume": "La loi n° 228 du 27 novembre 2026, publiée au Journal officiel italien le 9 décembre et en vigueur le 24 décembre, modifie l'expérimentation de trois ans sur la pulvérisation par drone créée en 2025 : les trois ans courront à partir de l'adoption du décret d'application, toujours attendu. En Ligurie, le projet DROLig a présenté le 15 décembre ses premiers essais sur vignes en terrasses, menés à l'eau.",
+    "lecture": "L'Italie vit ce que la France a vécu en 2025 et 2026 : une loi qui ouvre, puis l'attente du texte d'application. Aucune année d'essai n'est perdue sur le papier, mais les vignerons attendent. En France, les textes existent pour les fortes pentes ; la prochaine étape, ce sont des essais qui produisent des données."
+  },
+  {
+    "date": "2026-12-15",
+    "semaine": "2026-12-21",
+    "categorie": "Réglementaire",
+    "titre": "États-Unis : 27 000 acres pulvérisées par drone, et des mois d'attente pour les autorisations",
+    "source": "DroneXL",
+    "url": "https://dronexl.co/2026/12/15/pennsylvania-spray-drone-operator-27000-acres-faa-44807-delays/",
+    "pays": "États-Unis",
+    "mots_cles": [
+      "réglementation",
+      "épandage par drone",
+      "BVLOS"
+    ],
+    "resume": "En Pennsylvanie, un opérateur a traité plus de 27 000 acres par drone en 2026, contre 6 000 en 2025. Sa demande d'accès à l'espace aérien attend depuis le 17 juillet et le renouvellement de sa dérogation fédérale, déposé en mars, n'a pas de réponse ; il dit avoir refusé des milliers d'acres. La règle sur les vols hors vue n'est toujours pas publiée.",
+    "lecture": "Même là où le drone agricole décolle vraiment, c'est l'administration qui fixe le rythme. Un projet de traitement par drone se prépare des mois à l'avance, dossier compris. C'est pour cela que notre demande d'autorisation expérimentale pour 2027 se construit dès cet hiver."
+  },
+  {
+    "date": "2026-12-19",
+    "semaine": "2026-12-21",
+    "categorie": "Agricole",
+    "titre": "Gironde : 150 hectares de vigne présélectionnés pour un rachat à 4 000 euros l'hectare",
+    "source": "Bordeaux Gazette",
+    "url": "https://bordeaux-gazette.com/+crise-viticole-en-gironde-150-hectares-preselectionnes-pour-un-rachat+.html",
+    "pays": "France",
+    "mots_cles": [
+      "économie",
+      "Bordeaux",
+      "arrachage"
+    ],
+    "resume": "La préfète de Gironde a annoncé le 16 décembre que 150 hectares étaient présélectionnés pour être rachetés par la future Foncière d'avenir en Gironde, à 4 000 euros l'hectare en moyenne. L'appel à manifestation d'intérêt du printemps avait reçu 430 candidatures pour environ 4 400 hectares. La société, dotée de 20 millions d'euros, est désormais annoncée pour début 2027.",
+    "lecture": "4 000 euros l'hectare : le prix dit la profondeur de la crise bordelaise. Le vignoble qui reste devra être conduit avec moins de bras, et chaque passage compter. Savoir où aller voir en priorité devient une question économique, pas seulement technique."
+  },
+  {
+    "date": "2026-12-20",
+    "semaine": "2026-12-21",
+    "categorie": "Technique",
+    "titre": "Castille-et-León : l'Itacyl lance DroneCare pour mesurer dérive et pénétration des traitements par drone",
+    "source": "El Debate (Agencia Ical)",
+    "url": "https://www.eldebate.com/espana/castilla-y-leon/20261220/incorporacion-drones-agricultura-castilla-leon-han-venido-quedarse_493725.html",
+    "pays": "Espagne",
+    "mots_cles": [
+      "drone",
+      "épandage par drone",
+      "télédétection",
+      "Espagne"
+    ],
+    "resume": "L'institut technologique agraire de Castille-et-León renforce son travail de télédétection par drone et lance DroneCare, un projet qui mesure la dérive et la pénétration des applications aériennes. Il distingue les drones d'observation, multispectraux ou thermiques, des drones de traitement, autorisés en Espagne seulement dans des cas très exceptionnels. La vigne est citée comme culture prioritaire, avec l'exemple du mildiou après la pluie.",
+    "lecture": "L'Espagne fait ce qu'il faut faire avant d'autoriser : mesurer où va le produit. Le discours de l'Itacyl rejoint le nôtre : le drone ne remplace pas le vigneron, il complète la décision. L'observation d'abord, le traitement ensuite et sous conditions."
+  },
+  {
+    "date": "2026-12-18",
+    "semaine": "2026-12-21",
+    "categorie": "Agronomique",
+    "titre": "Espagne : drone multispectral et météo pour estimer la contrainte hydrique de la vigne",
+    "source": "MDPI Remote Sensing",
+    "url": "https://www.mdpi.com/2072-4292/18/24/4392",
+    "pays": "Espagne",
+    "mots_cles": [
+      "stress hydrique",
+      "télédétection",
+      "IA",
+      "Espagne"
+    ],
+    "resume": "Des chercheurs de l'Université polytechnique de Madrid ont suivi un Merlot près de Tolède de 2021 à 2023 avec une caméra multispectrale. Les modèles simples fondés sur le NDVI perdent nettement en précision appliqués à une nouvelle année. Un modèle d'apprentissage automatique combinant les quatre bandes avec la température et l'humidité de l'air atteint un R² de 0,81 en validation sur 2023, sans garantie d'une saison à l'autre selon les auteurs.",
+    "lecture": "Encore une étude qui le confirme : un indice de végétation seul ne se transpose pas d'une année à l'autre. C'est la base d'images accumulée vol après vol, avec son contexte météo, qui rend un modèle fiable. Une carte NDRE se lit toujours avec la saison qui l'a produite."
+  },
+  {
+    "date": "2026-12-17",
+    "semaine": "2026-12-21",
+    "categorie": "Agronomique",
+    "titre": "Grappes compactes : des gènes actifs dès les premiers stades annoncent le risque de pourriture",
+    "source": "Vinetur",
+    "url": "https://www.vinetur.com/en/20261217113489/study-links-early-gene-activity-to-how-tightly-grapes-cluster.html",
+    "pays": "Chili, Allemagne",
+    "mots_cles": [
+      "pourriture",
+      "génétique"
+    ],
+    "resume": "Une équipe chilienne et allemande, publiée dans BMC Genomics, relie la compacité des grappes à l'activité de gènes liés à la paroi cellulaire et aux défenses, dès les premiers stades de développement. Le travail porte sur deux saisons et a été validé sur six génotypes. Des grappes trop serrées retiennent l'humidité et favorisent la pourriture ; ces marqueurs serviront d'abord à la sélection.",
+    "lecture": "Un résultat pour les sélectionneurs, pas encore pour la parcelle. Il rappelle une limite honnête du drone : il voit la canopée, pas l'intérieur de la grappe. La pourriture se gère encore au rang ; le drone peut seulement aider à choisir les rangs à visiter en premier."
+  },
+  {
     "date": "2026-12-11",
     "semaine": "2026-12-14",
     "categorie": "Réglementaire",
