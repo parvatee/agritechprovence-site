@@ -1,5 +1,120 @@
 [
   {
+    "date": "2026-12-26",
+    "semaine": "2026-12-28",
+    "categorie": "Réglementaire",
+    "titre": "États-Unis : la FCC interdit les drones DJI vendus sous d'autres marques, XAG aussi visé",
+    "source": "DroneXL",
+    "url": "https://dronexl.co/2026/12/26/pilot-institute-news-update-fcc-bans-rebranded-dji-south-carolina-law-amazon-zipline/",
+    "pays": "États-Unis",
+    "mots_cles": [
+      "réglementation",
+      "DJI",
+      "XAG",
+      "FCC"
+    ],
+    "resume": "Le 22 décembre, la FCC a décidé d'interdire l'import et la vente de drones DJI commercialisés sous d'autres marques, pour dix entités liées à DJI et à XAG, deux grands fabricants de drones de pulvérisation. L'interdiction s'appliquera 60 jours après publication au Federal Register ; les drones déjà achetés peuvent continuer à voler, mais les pièces risquent de manquer.",
+    "lecture": "En France, rien ne change pour l'instant. Mais la dépendance de la filière à deux fabricants est un risque d'approvisionnement : les données et les méthodes doivent rester indépendantes du matériel, pour changer de drone sans perdre l'historique des parcelles."
+  },
+  {
+    "date": "2026-12-26",
+    "semaine": "2026-12-28",
+    "categorie": "Agricole",
+    "titre": "Espagne : 18 000 hectares de vigne en moins en 2026",
+    "source": "Vinetur",
+    "url": "https://www.vinetur.com/en/20261226114079/spains-vineyard-area-shrinks-by-18000-hectares-in-2026.html",
+    "pays": "Espagne",
+    "mots_cles": [
+      "économie",
+      "arrachage",
+      "Espagne"
+    ],
+    "resume": "Selon les données provisoires du ministère espagnol de l'Agriculture, le vignoble couvre 887 093 hectares en 2026, en baisse de 2 % sur un an, surtout à cause des arrachages aidés. Depuis 2016, l'Espagne a perdu près de 60 000 hectares, et les stocks progressent de 8,9 % à 52,9 millions d'hectolitres.",
+    "lecture": "L'Espagne vit la même équation que la France : moins de surfaces, des stocks qui pèsent. Chaque passage dans les rangs doit être utile ; le drone évite de dépenser du temps et de la récolte là où ce n'est pas nécessaire."
+  },
+  {
+    "date": "2026-12-26",
+    "semaine": "2026-12-28",
+    "categorie": "Agronomique",
+    "titre": "Espagne : un Merlot sous panneaux solaires produit 2,2 % de raisin en plus",
+    "source": "Vinetur",
+    "url": "https://www.vinetur.com/en/20261226114082/merlot-vines-under-solar-panels-yielded-22-more-grapes-in-a-southern-spain-trial.html",
+    "pays": "Espagne",
+    "mots_cles": [
+      "climat",
+      "agrivoltaïsme",
+      "rendement"
+    ],
+    "resume": "À Almería, un essai suivi par l'institut allemand DLR compare 28 ceps de Merlot ombragés par des panneaux fixes à 3 mètres et 28 ceps témoins, sur les vendanges 2025 et 2026. Sous les panneaux, la lumière baisse d'environ 40 % et l'air est plus frais de 0,5 °C en été ; les raisins sont plus petits, plus sucrés et moins acides. La source ne donne pas de test statistique pour l'écart de 2,2 %.",
+    "lecture": "Une piste intéressante pour protéger la vigne des canicules, à lire comme un premier signal et non comme une preuve : 28 ceps contre 28, c'est un début."
+  },
+  {
+    "date": "2026-12-25",
+    "semaine": "2026-12-28",
+    "categorie": "Agronomique",
+    "titre": "Occitanie : en bio, faucher puis travailler le sol au débourrement ne coûte pas de rendement",
+    "source": "Vinetur",
+    "url": "https://www.vinetur.com/en/20261225114050/french-vineyard-trial-finds-no-yield-loss-after-mowing-winter-cover-crops-and-shallow-tilling-at-budbreak.html",
+    "pays": "France",
+    "mots_cles": [
+      "agriculture biologique",
+      "couverts végétaux",
+      "stress hydrique",
+      "rendement"
+    ],
+    "resume": "Sur sept vignobles bio de l'Hérault, de l'Aude et des Pyrénées-Orientales, de 2022 à 2024, le fauchage du couvert hivernal suivi d'un travail superficiel au débourrement n'a réduit ni le rendement ni le poids des bois de taille. Le rouleau a fait perdre 14 % de rendement ; les trois saisons étaient plus sèches que la normale et les auteurs limitent leurs conclusions aux climats méditerranéens secs.",
+    "lecture": "Un résultat parlant pour le Luberon, où l'eau est le facteur limitant. Les cartes de vigueur aident à repérer, d'une année sur l'autre, les rangs qui souffrent de la concurrence du couvert."
+  },
+  {
+    "date": "2026-12-24",
+    "semaine": "2026-12-28",
+    "categorie": "Réglementaire",
+    "titre": "États-Unis : la règle sur les vols hors vue sort de la revue de la Maison-Blanche, modifiée",
+    "source": "DroneXL",
+    "url": "https://dronexl.co/2026/12/24/part-108-clears-white-house-review-with-changes/",
+    "pays": "États-Unis",
+    "mots_cles": [
+      "réglementation",
+      "BVLOS",
+      "drone"
+    ],
+    "resume": "La revue de la Maison-Blanche sur la règle finale Part 108, qui encadre les vols de drones hors vue, s'est achevée le 22 décembre, 165 jours après réception et 15 jours après l'échéance fixée par le Congrès. Le texte a été modifié pendant la revue, sans que l'on sache sur quels points, et n'est pas encore publié : chaque vol hors vue reste soumis à une dérogation au cas par cas.",
+    "lecture": "C'est l'étape qui débloque, mais pas encore la règle. Les garanties exigées pour faire voler un drone loin du pilote seront à suivre de près, car le débat se pose aussi en Europe."
+  },
+  {
+    "date": "2026-12-23",
+    "semaine": "2026-12-28",
+    "categorie": "Agronomique",
+    "titre": "Argentine : un drone Mavic 3M et des statistiques pour cartographier l'état hydrique de la vigne",
+    "source": "Noticias de Campo",
+    "url": "https://www.noticiasdecampo.com/2026/12/23/drones-estadistica-estado-hidrico-vinedos-inta-junin-ecoagsus/",
+    "pays": "Argentine",
+    "mots_cles": [
+      "stress hydrique",
+      "télédétection",
+      "NDRE",
+      "DJI"
+    ],
+    "resume": "L'INTA Junín et l'entreprise EcoAgsus ont suivi une parcelle de Bonarda à Mendoza sur deux saisons, avec un DJI Mavic 3M et des mesures de potentiel hydrique sur 36 ceps. Leurs modèles, construits sur 11 indices multispectraux, expliquent plus de 80 % de la variabilité du potentiel hydrique, avec le NDVI et le NDRE comme variables les plus utiles ; la précision est meilleure quand le vol a lieu le jour des mesures au sol.",
+    "lecture": "C'est notre matériel et notre logique : l'image ne suffit pas, il faut la caler sur le terrain. La synchronisation entre vol et observation au sol est la clé, et nous l'appliquons déjà au repérage des foyers de mildiou."
+  },
+  {
+    "date": "2026-12-22",
+    "semaine": "2026-12-28",
+    "categorie": "Technique",
+    "titre": "Agtech 2026 : 91,6 milliards de dollars annoncés, dont la moitié en argent public et en prêts",
+    "source": "AgriTech Tomorrow",
+    "url": "https://agritechtomorrow.com/news/2026/12/22/igrow-2026-agtech-funding-report",
+    "pays": "International",
+    "mots_cles": [
+      "économie",
+      "levée de fonds",
+      "aides publiques"
+    ],
+    "resume": "Le bilan d'iGrow News recense 531 opérations et 91,6 milliards de dollars annoncés dans l'agtech du 1er janvier au 15 décembre 2026. L'investissement public pèse 29,9 milliards et les prêts 17,1 milliards ; les startups n'ont reçu que 3,2 milliards, soit 3,5 % du total.",
+    "lecture": "L'argent existe, mais il passe surtout par les pouvoirs publics. Pour une jeune entreprise de l'agritech viticole, les aides publiques et les prix sont une voie au moins aussi sérieuse que la levée de fonds."
+  },
+  {
     "date": "2026-12-19",
     "semaine": "2026-12-21",
     "categorie": "Réglementaire",
