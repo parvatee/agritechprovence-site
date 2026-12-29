@@ -161,6 +161,8 @@ def page(fname, title, desc, key, body, lang="fr"):
 # Revue de presse, du plus recent au plus ancien. url = None tant que le lien n'est pas connu.
 PRESS = [
     # (media, date, titre, url, libelle du lien, affiche en page d'accueil)
+    ("Le Boukin Luberon · Instagram", "29 déc. 2026", "De la tech à la terre, partie 1 : portrait vidéo de Julie Demarigny",
+     "https://www.instagram.com/p/DhihhIns_ge/", "Regarder", False),
     ("Made in Marseille", "18 déc. 2026", "Quatre start-ups régionales primées pour leurs innovations en intelligence artificielle",
      "https://madeinmarseille.net/actualite/216791-intelligence-artificielle-start-ups-caap/", "Lire l'article", False),
     ("Gomet'", "17 déc. 2026", "IA et territoire : le Crédit Agricole Alpes Provence prime quatre start-up",
