@@ -3,7 +3,7 @@
   --nuit:#0E130C; --nuit-ligne:#263021;
   --creme:#F5F4EE; --sable:#E9E8DF; --blanc:#fff;
   --encre:#1A1F16; --gris:#4F5747; --gris-clair:#C3C9B4; --bord:#D3D2C6;
-  --vert:#6D9034; --vert-texte:#4A6620; --vert-fonce:#2E4019; --signal:#CFE07A;
+  --vert:#6EA141; --vert-texte:#3C5B2B; --vert-fonce:#2F401D; --signal:#E8724A; --orange:#D75427;
   --titre:'Archivo',system-ui,sans-serif; --texte:'Source Sans 3',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
   --rayon:10px; --largeur:1240px;
 }
@@ -26,7 +26,7 @@ p{margin:0}
 .stack{display:flex;flex-direction:column;gap:18px}
 .stack--lg{gap:40px}
 .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--vert-texte);margin:0}
-.section--nuit .eyebrow{color:var(--signal)} .section--vert .eyebrow{color:#D8E69A}
+.section--nuit .eyebrow{color:var(--signal)} .section--vert .eyebrow{color:#F3A383}
 .muted{color:var(--gris)} .section--nuit .muted{color:var(--gris-clair)} .section--vert .muted{color:#D5DCC6}
 .lead{font-size:21px}
 .grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--min,300px)),1fr))}
@@ -36,7 +36,7 @@ p{margin:0}
 
 /* Boutons */
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:13px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent;font:inherit;font-weight:600;cursor:pointer}
-.btn--signal{background:var(--signal);color:var(--nuit)}.btn--signal:hover{background:#DDEB93;color:var(--nuit)}
+.btn--signal{background:var(--orange);color:#fff}.btn--signal:hover{background:#BF4519;color:#fff}
 .btn--ghost{border-color:#5B6A4C;color:#EEF0E6}.btn--ghost:hover{border-color:var(--signal);color:var(--signal)}
 .btn--nuit{background:var(--nuit);color:#EEF0E6}.btn--nuit:hover{background:#26301f;color:#fff}
 .btns{display:flex;flex-wrap:wrap;gap:14px}
@@ -148,7 +148,7 @@ details.fold > *:last-child{padding-bottom:20px}
 .legal h2{font-size:24px;margin-top:32px}
 .legal p{margin-top:8px}
 
-.skip{position:absolute;left:-999px;top:0;background:var(--signal);color:var(--nuit);padding:10px 16px;z-index:20}
+.skip{position:absolute;left:-999px;top:0;background:var(--orange);color:#fff;padding:10px 16px;z-index:20}
 .skip:focus{left:16px;top:8px}
 :focus-visible{outline:3px solid var(--signal);outline-offset:2px}
 body{overflow-wrap:break-word}
