@@ -45,7 +45,7 @@ p{margin:0}
 .site-header{background:var(--creme);border-bottom:1px solid var(--bord);position:sticky;top:0;z-index:10}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--encre)}
-.brand img{width:68px;height:68px}
+.brand img{width:auto;height:60px;display:block}
 .brand span{display:flex;flex-direction:column;line-height:1.15}
 .brand b{font-family:var(--titre);font-weight:800;font-size:20px;letter-spacing:.05em;color:var(--vert-fonce)}
 .brand small{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--gris);text-transform:uppercase}
@@ -63,7 +63,7 @@ p{margin:0}
   .menu .btn{margin-top:8px;justify-content:center}
   .nav{position:relative}
 }
-@media (max-width:480px){.brand img{width:52px;height:52px}.brand b{font-size:17px}.brand small{display:none}}
+@media (max-width:480px){.brand img{height:50px}}
 
 /* Héros */
 .hero{padding-top:72px;padding-bottom:88px}
@@ -141,7 +141,7 @@ details.fold > *:last-child{padding-bottom:20px}
 .site-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding-top:40px;padding-bottom:40px}
 .site-footer a{color:#D6DBC9}
 .site-footer .brand-mini{display:flex;align-items:center;gap:12px}
-.site-footer .brand-mini img{width:40px;height:40px}
+.site-footer .brand-mini img{width:auto;height:48px;background:#fff;padding:8px 12px;border-radius:8px;box-sizing:content-box}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:22px}
 
 /* Mentions légales */

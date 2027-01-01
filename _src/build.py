@@ -125,7 +125,9 @@ def page(fname, title, desc, key, body, lang="fr"):
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{SITE_URL}/assets/img/mildiou-foyers.jpg">
 <meta property="og:locale" content="{"en_GB" if en else "fr_FR"}">
+<link rel="icon" type="image/svg+xml" href="{P}assets/img/logo-symbole.svg">
 <link rel="icon" type="image/png" href="{P}assets/img/favicon.png">
+<link rel="apple-touch-icon" href="{P}assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400&display=swap">
@@ -135,7 +137,7 @@ def page(fname, title, desc, key, body, lang="fr"):
 <a class="skip" href="#contenu">{T["skip"]}</a>
 <header class="site-header">
 <div class="wrap nav">
-<a class="brand" href="index.html"><img src="{P}assets/img/logo.png" alt="{T["logo"]}" width="68" height="68"><span><b>AGRITECH PROVENCE</b><small>{T["tag"]}</small></span></a>
+<a class="brand" href="index.html"><img src="{P}assets/img/logo-horizontal.svg" alt="{T["logo"]}" width="158" height="60"></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 <ul class="menu" id="menu">
 {items}
@@ -148,7 +150,7 @@ def page(fname, title, desc, key, body, lang="fr"):
 </main>
 <footer class="site-footer">
 <div class="wrap">
-<div class="brand-mini"><img src="{P}assets/img/logo.png" alt="" width="40" height="40"><span>{T["foot"]}</span></div>
+<div class="brand-mini"><img src="{P}assets/img/logo-horizontal.svg" alt="" width="126" height="48"><span>{T["foot"]}</span></div>
 <nav aria-label="{T["sec"]}"><a href="{LINKEDIN}">LinkedIn</a><a href="{INSTAGRAM}">Instagram</a><a href="presse.html">{T["press"]}</a>{T["legal"]}</nav>
 </div>
 </footer>
